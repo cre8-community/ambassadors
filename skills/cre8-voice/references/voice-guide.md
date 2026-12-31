@@ -1,8 +1,8 @@
 # Learning a voice
 
-## 1. Get 30 to 50 original posts
+## 1. Get their original posts
 
-Try these in order:
+Offer these two:
 
 1. **Read their profile with a browser extension (recommended).** Use Claude in Chrome, or the browser tool their agent already has. If it is missing, help them install it from the official store, or switch to pasting. Ask for their handle, open the Posts tab and scroll until you have about 20 to 30 original posts. Skip reposts, replies and ads. Only read: do not post, like, follow or open messages, and do not ask for a password.
 2. **Paste.** Ask for posts they like, any number they have at hand.
