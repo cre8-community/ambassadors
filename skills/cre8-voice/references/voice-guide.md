@@ -4,9 +4,10 @@
 
 Try these in order:
 
-1. **X archive.** In X settings, request an archive of your data. It can take a day or more. Then run `python3 scripts/voice.py path/to/tweets.js`.
-2. **Paste.** Ask for posts they like, with a line of `---` between them. Save as a text file and run the same script.
-3. **Read their profile,** if you have a tool that can. Expect gaps, and expect many reposts.
+1. **Read their profile with a browser extension (recommended).** Use Claude in Chrome, or the browser tool their agent already has. If it is missing, help them install it from the official store, or switch to pasting. Ask for their handle, open the Posts tab and scroll until you have about 20 to 30 original posts. Skip reposts, replies and ads. Only read: do not post, like, follow or open messages, and do not ask for a password.
+2. **Paste.** Ask for posts they like, any number they have at hand.
+
+Save the posts to a text file with a line of `---` between them, then run `python3 scripts/voice.py path/to/posts.txt`. If they already have an X archive, the script reads its `tweets.js` too.
 
 The script drops reposts, replies and near-empty posts, then prints simple counts. Ask which posts were sponsored or written by someone else, and drop those too.
 

@@ -17,14 +17,13 @@ If `cre8-facts` is not installed, ask them to install it first.
 
 ## How to guide them
 
-First say what will happen: share posts, answer a few short questions, get a skill. Then ask one question at a time, with short choices:
+Talk like a friend, one short question at a time.
 
-1. How would you like to share your posts: X archive, paste them here, or have me read your profile?
-2. Which of these did you write yourself?
-3. Which two or three sound most like you?
-4. Are there words or topics you would never use?
+1. **Get the posts.** Ask: "Want me to read your X profile with the browser extension, or would you rather paste a few posts you like?" Recommend the extension, because it is less work for them.
+2. **Pick.** Ask which ones they wrote themselves and which sound most like them.
+3. **Avoid.** Ask if there are words or topics they would never use.
 
-Skip any question they have already answered. After question 3, show what you noticed in a few lines and ask if it is right before writing anything.
+Skip anything they have already answered. After question 2, show what you noticed in a few lines and ask if it is right before writing anything.
 
 ## Steps
 
