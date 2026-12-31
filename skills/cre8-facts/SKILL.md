@@ -32,12 +32,12 @@ A product claim that is not in facts.md does not go in the post. Say it is missi
 
 Run this when they have just installed the skill, say "start" or 開始, or ask what it can do. If they already asked for something specific, such as writing or checking a post, do that first and ask only what you need.
 
-Ask one question at a time and wait for the answer. Offer short choices they can answer with a number. Never send the whole list at once.
+Talk like a friend helping out, not a form. Ask one short, open question at a time and wait for the answer. Do not explain the process or list options unless they are stuck.
 
-1. **Welcome.** Say in two lines what this does: it keeps CRE8 facts right, and their style stays theirs. Then ask: "Do you already have a skill or prompt you write posts with?"
+1. **Welcome.** Say in one line that you look after the CRE8 facts and the style stays theirs. Then ask: "Do you already have a skill or prompt you write posts with?"
    - **Yes:** ask for its name or for them to paste it. That skill writes, and this one supplies facts and checks. Go to question 2.
    - **No:** offer to build one from their past posts with `cre8-voice`. If they agree, switch to that skill, then come back to question 2. If they say no, go to question 2.
-2. **Topic.** Ask what they would like to post about, and offer the post ideas in the handbook as choices.
+2. **Topic.** Ask only: "What do you want to write about today?" (今天想寫什麼？) If they have an idea, go with it. If they are not sure, give two or three specific ideas, one line each, drawn from today's news, the bStocks dashboard or something they have told you. Do not read out the handbook's list of post ideas.
 3. **Their view.** Ask one question about that topic that only they can answer, such as what they hold or why they picked it. Use their words in the post. If they would rather skip it, do not invent an opinion for them.
 4. **Draft.** Write one short post, run step 3 below, and show it. Ask what they would change.
 5. **Finish.** Tell them the three things they can say next time: write a CRE8 post, check my CRE8 post, build my CRE8 writing skill.
