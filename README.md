@@ -15,7 +15,7 @@ Prefer to read? Start with the [handbook](skills/cre8-facts/handbook.md) and the
 
 Ask your AI agent:
 
-> Install the cre8-facts skill from https://github.com/cre8-community/ambassadors. Read it first and tell me what it does.
+> Install the cre8-facts skill from https://github.com/cre8-community/ambassadors. Read it first and tell me what it does. Once it is installed, help me get started.
 
 Or copy the folder yourself:
 
@@ -29,6 +29,8 @@ cp -R ambassadors/skills/cre8-voice ~/.claude/skills/   # optional
 **Using ChatGPT or another chat app?** Upload `facts.md` and `handbook.md` (or the `.zh.md` versions) to your project and ask it to use only those for CRE8 claims. The automatic check may not run there.
 
 ## Use
+
+First time? Say "**start CRE8**". It asks one question at a time and takes you to your first post. After that, just say:
 
 - "Write a CRE8 post about AI chips" (your own writing skill keeps its style)
 - "Check my CRE8 post"

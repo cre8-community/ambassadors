@@ -15,7 +15,7 @@
 
 把這句話貼給你的 AI：
 
-> 幫我安裝 https://github.com/cre8-community/ambassadors 裡的 cre8-facts skill。先讀過內容，跟我說它會做什麼，再安裝。
+> 幫我安裝 https://github.com/cre8-community/ambassadors 裡的 cre8-facts skill。先讀過內容，跟我說它會做什麼，再安裝。裝好後帶我開始。
 
 也可以自己複製資料夾：
 
@@ -29,6 +29,8 @@ cp -R ambassadors/skills/cre8-voice ~/.claude/skills/   # 選裝
 **用 ChatGPT 或其他聊天工具？** 把 `facts.zh.md` 和 `handbook.zh.md` 上傳到專案，請它講到 CRE8 時只用這兩份。自動檢查在那裡不一定能跑。
 
 ## 怎麼用
+
+第一次用，說「**開始用 CRE8**」，它會一次問一題，帶你完成第一篇貼文。之後可以直接說：
 
 - 「幫我寫一篇 CRE8 的 AI 晶片貼文」（你原本的寫作 skill 會保留自己的風格）
 - 「幫我檢查這篇 CRE8 貼文」
