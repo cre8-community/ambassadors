@@ -14,7 +14,7 @@ ALWAYS = [
     (r"\brisk[- ]free\b|零風險|零风险|無風險|无风险", "Name the risk instead."),
     (r"\bpassive income\b|被動收入|被动收入", "Describe what the feature does."),
     (r"\bbeat(s|ing)? the market\b|打敗大盤|跑贏大盤|跑赢大盘", "Describe what the feature does."),
-    (r"cre8finance\.app|cre8fin\.com", "Not our website. Use cre8.finance."),
+    (r"\bcre8(?!\.finance\b)[\w-]*\.(app|com|io|xyz|org|net|fi|co|site|finance)\b", "Not our website. Use cre8.finance."),
 ]
 # Posts that mention CRE8.
 CRE8_ERROR = [

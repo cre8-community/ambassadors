@@ -64,4 +64,4 @@
 - X：https://x.com/CRE8Finance
 - Telegram：https://t.me/CRE8Finance
 
-cre8finance.app 並非 CRE8 官方網站。CRE8 與 Solana 上的 CRE8 Finance 無關。
+請注意仿冒網站與帳號，一律以上列官方連結為準。

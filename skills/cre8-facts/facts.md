@@ -64,4 +64,4 @@ This is the only source for product facts. If something is not in this file, do 
 - X: https://x.com/CRE8Finance
 - Telegram: https://t.me/CRE8Finance
 
-cre8finance.app is not ours, and we are not related to the CRE8 Finance project on Solana.
+Beware of fake websites and accounts. Use only the official links above.
